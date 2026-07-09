@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeCraft | Modern Web Development Agency & Startup Solutions</title>
+  <meta name="description" content="CodeCraft designs and builds premium, modern, responsive websites and web apps. Elevate your startup's digital presence with clean code and beautiful designs.">
+  <meta name="keywords" content="web development, startup web design, responsive website agency, frontend development, CodeCraft">
+  <meta name="author" content="CodeCraft">
+  
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. LOADING SCREEN -->
+  <div id="loader-wrapper">
+    <div class="loader">
+      <div class="loader-spinner"></div>
+      <div class="loader-logo">Code<span>Craft</span></div>
+    </div>
+  </div>
+
+  <!-- BACK TO TOP BUTTON -->
+  <button id="back-to-top" aria-label="Back to Top">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+      <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/>
+    </svg>
+  </button>
+
+  <!-- 2. HEADER & NAVIGATION -->
+  <header class="header">
+    <div class="container">
+      <a href="#home" class="logo" aria-label="CodeCraft Home">
+        <!-- SVG Logo -->
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16 2L2 9l14 7 14-7-14-7z" />
+          <path d="M2 17l14 7 14-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M2 23l14 7 14-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Code<span>Craft</span>
+      </a>
+
+      <!-- Hamburger Menu for Mobile -->
+      <button class="hamburger" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" role="navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-signin">Sign In</button>
+        <a href="#contact" class="btn btn-primary">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. HERO SECTION -->
+    <section id="home" class="hero">
+      <!-- Background floating blurs -->
+      <div class="blur-circle blur-circle-1"></div>
+      <div class="blur-circle blur-circle-2"></div>
+      <div class="blur-circle blur-circle-3"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal reveal-left">
+          <div class="hero-badge">
+            <span></span>
+            Next-Gen Web Agency
+          </div>
+          <h1 class="hero-title">
+            Build <span id="typing-span">Modern Websites</span><span class="typewriter-cursor">|</span><br>That Stand Out
+          </h1>
+          <p class="hero-text">
+            We design beautiful, responsive and user-friendly websites that help startups and modern businesses scale their digital presence.
+          </p>
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary">Explore More</a>
+            <a href="#contact" class="btn btn-outline">Contact Us</a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper reveal reveal-right">
+          <!-- Animated Hero SVG Illustration -->
+          <svg class="floating-svg" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+            <!-- Grid Background -->
+            <defs>
+              <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(96, 165, 250, 0.08)" stroke-width="1" />
+              </pattern>
+              <linearGradient id="gradient-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#60A5FA" />
+                <stop offset="100%" stop-color="#2563EB" />
+              </linearGradient>
+              <linearGradient id="gradient-purple" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#C084FC" />
+                <stop offset="100%" stop-color="#8B5CF6" />
+              </linearGradient>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)" />
+            
+            <!-- Graphic Circles & Accents -->
+            <circle cx="400" cy="120" r="40" fill="url(#gradient-purple)" opacity="0.15" />
+            <circle cx="100" cy="380" r="60" fill="url(#gradient-blue)" opacity="0.1" />
+            
+            <!-- Dashboard Base Mockup -->
+            <rect x="80" y="140" width="340" height="220" rx="16" fill="#0F172A" opacity="0.95" stroke="#1E293B" stroke-width="3" />
+            
+            <!-- Header bar of dashboard -->
+            <rect x="80" y="140" width="340" height="30" rx="16" fill="#1E293B" />
+            <circle cx="105" cy="155" r="5" fill="#EF4444" />
+            <circle cx="120" cy="155" r="5" fill="#F59E0B" />
+            <circle cx="135" cy="155" r="5" fill="#10B981" />
+            <rect x="160" y="150" width="100" height="10" rx="5" fill="#334155" />
+            
+            <!-- Code Lines inside editor mockup -->
+            <rect x="100" y="195" width="80" height="8" rx="4" fill="#3B82F6" />
+            <rect x="100" y="215" width="120" height="8" rx="4" fill="#A78BFA" />
+            <rect x="120" y="235" width="160" height="8" rx="4" fill="#34D399" />
+            <rect x="120" y="255" width="90" height="8" rx="4" fill="#F472B6" />
+            <rect x="100" y="275" width="60" height="8" rx="4" fill="#60A5FA" />
+            
+            <!-- Floating Code card popup (Glassmorphism effect) -->
+            <g transform="translate(240, 210)">
+              <rect width="180" height="110" rx="12" fill="rgba(30, 41, 59, 0.7)" stroke="rgba(255,255,255,0.1)" stroke-width="1.5" style="backdrop-filter: blur(10px);" />
+              <rect x="20" y="20" width="140" height="6" rx="3" fill="#10B981" />
+              <rect x="20" y="35" width="110" height="6" rx="3" fill="#64748B" />
+              <!-- Analytics chart mockup inside floating popup -->
+              <path d="M 20 90 L 50 65 L 80 80 L 110 50 L 140 70 L 160 45" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" />
+              <circle cx="110" cy="50" r="4" fill="#3B82F6" />
+              <circle cx="160" cy="45" r="4" fill="#3B82F6" />
+            </g>
+
+            <!-- Floating circular gears / tech items -->
+            <g transform="translate(70, 270)">
+              <circle cx="0" cy="0" r="30" fill="rgba(37, 99, 235, 0.1)" stroke="#3B82F6" stroke-width="1.5" />
+              <!-- Small code tag inside -->
+              <path d="M-8 -6 L-14 0 L-8 6 M8 -6 L14 0 L8 6 M-2 8 L2 -8" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" />
+            </g>
+
+            <!-- Dynamic element: Floating tag -->
+            <g transform="translate(320, 100)">
+              <rect width="110" height="35" rx="8" fill="#2563EB" stroke="#60A5FA" stroke-width="1.5" />
+              <text x="18" y="22" fill="#FFFFFF" font-family="'Poppins', sans-serif" font-size="11" font-weight="600">Responsive</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ABOUT SECTION -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-image reveal reveal-left">
+          <!-- Analytics Mockup SVG for About section -->
+          <svg viewBox="0 0 500 450" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="primary-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="rgba(37, 99, 235, 0.4)" />
+                <stop offset="100%" stop-color="rgba(37, 99, 235, 0)" />
+              </linearGradient>
+            </defs>
+            <!-- UI Base -->
+            <rect x="40" y="30" width="420" height="360" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" />
+            <!-- Inner Box -->
+            <rect x="70" y="70" width="360" height="150" rx="12" fill="url(#primary-grad)" />
+            <!-- Chart Line -->
+            <path d="M 70 200 C 140 180, 150 100, 220 120 C 290 140, 310 80, 430 90" fill="none" stroke="#2563EB" stroke-width="4" stroke-linecap="round" />
+            <!-- Dots on Line -->
+            <circle cx="220" cy="120" r="6" fill="#2563EB" stroke="#FFFFFF" stroke-width="2" />
+            <circle cx="430" cy="90" r="6" fill="#2563EB" stroke="#FFFFFF" stroke-width="2" />
+            <circle cx="155" cy="155" r="6" fill="#60A5FA" stroke="#FFFFFF" stroke-width="2" />
+            <!-- Bar Chart Representation Below -->
+            <rect x="70" y="250" width="35" height="100" rx="6" fill="#F1F5F9" />
+            <rect x="70" y="280" width="35" height="70" rx="6" fill="#2563EB" />
+            
+            <rect x="120" y="250" width="35" height="100" rx="6" fill="#F1F5F9" />
+            <rect x="120" y="295" width="35" height="55" rx="6" fill="#60A5FA" />
+            
+            <rect x="170" y="250" width="35" height="100" rx="6" fill="#F1F5F9" />
+            <rect x="170" y="265" width="35" height="85" rx="6" fill="#1E40AF" />
+            
+            <rect x="220" y="250" width="35" height="100" rx="6" fill="#F1F5F9" />
+            <rect x="220" y="290" width="35" height="60" rx="6" fill="#3B82F6" />
+
+            <!-- Circular Progress Indicator on top right -->
+            <g transform="translate(320, 240)">
+              <circle cx="50" cy="50" r="35" fill="none" stroke="#E2E8F0" stroke-width="8" />
+              <circle cx="50" cy="50" r="35" fill="none" stroke="#1E40AF" stroke-width="8" stroke-dasharray="220" stroke-dashoffset="60" stroke-linecap="round" transform="rotate(-90 50 50)" />
+              <text x="50" y="56" font-family="'Poppins', sans-serif" font-weight="700" font-size="16" fill="#0F172A" text-anchor="middle">75%</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="about-content reveal reveal-right">
+          <span class="section-subtitle">Who We Are</span>
+          <h2 class="section-title" style="margin-bottom: 24px;">Empowering Startups with State-of-the-Art Web Systems</h2>
+          <p class="about-desc">
+            At CodeCraft, we believe your website is the face of your business. We engineer cutting-edge digital experiences utilizing the absolute latest web standards. From simple portfolio sites to complex dashboards and database systems, our goal is performance, utility, and beautiful pixel-perfect designs.
+          </p>
+          <p class="about-desc" style="margin-bottom: 40px;">
+            We collaborate directly with founders to create design systems that tell their stories. Let's design, code, and launch a system that converts visitors into customers.
+          </p>
+
+          <!-- Statistics cards -->
+          <div class="stats-container">
+            <div class="stat-card">
+              <span class="stat-num" data-target="100" data-suffix="+">0</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-target="50" data-suffix="+">0</span>
+              <span class="stat-label">Clients</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-target="5" data-suffix="+">0</span>
+              <span class="stat-label">Years Exp</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SERVICES SECTION -->
+    <section id="services" class="section dark-layout">
+      <!-- Accent Wave divider -->
+      <div class="wave-divider">
+        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-subtitle" style="color: var(--accent);">Our Services</span>
+          <h2 class="section-title">High-Impact Services Tailored for Growth</h2>
+        </div>
+
+        <div class="services-grid">
+          <!-- Card 1: Web Design -->
+          <div class="service-card reveal reveal-up">
+            <div class="service-icon">
+              <!-- Web Design SVG -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.53c-.26-.81-1-1.4-1.9-1.4h-1v-3c0-.55-.45-1-1-1h-6v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Web Design</h3>
+            <p class="service-desc">Stunning mockups and landing layouts designed specifically to align with modern corporate brand identities.</p>
+          </div>
+
+          <!-- Card 2: Frontend Development -->
+          <div class="service-card reveal reveal-up" style="transition-delay: 0.1s;">
+            <div class="service-icon">
+              <!-- Code/Terminal SVG -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Frontend Development</h3>
+            <p class="service-desc">Clean, semantic HTML5, modern modular CSS3 structures, and fast JavaScript logical modules built to scale.</p>
+          </div>
+
+          <!-- Card 3: Responsive Websites -->
+          <div class="service-card reveal reveal-up" style="transition-delay: 0.2s;">
+            <div class="service-icon">
+              <!-- Devices SVG -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 6h18V4H4c-1.1 0-2 .9-2 2v11H0v3h14v-3H4V6zm19 2h-6c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h6c.55 0 1-.45 1-1V9c0-.55-.45-1-1-1zm-1 9h-4v-7h4v7z"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Responsive Websites</h3>
+            <p class="service-desc">Tested across dozens of devices. Fluid media queries ensure seamless experiences on smartphones, iPads, and desktops.</p>
+          </div>
+
+          <!-- Card 4: UI/UX Design -->
+          <div class="service-card reveal reveal-up">
+            <div class="service-icon">
+              <!-- Figma/Pen tool SVG -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+              </svg>
+            </div>
+            <h3 class="service-title">UI/UX Design</h3>
+            <p class="service-desc">User-centric journeys, wireframes, and design patterns structured around user psychology to maximize conversion rates.</p>
+          </div>
+
+          <!-- Card 5: SEO Optimization -->
+          <div class="service-card reveal reveal-up" style="transition-delay: 0.1s;">
+            <div class="service-icon">
+              <!-- Search Optimization SVG -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+              </svg>
+            </div>
+            <h3 class="service-title">SEO Optimization</h3>
+            <p class="service-desc">Semantic heading hierarchy, lighting-fast load speeds, metadata setup, and mobile responsiveness tags mapped out.</p>
+          </div>
+
+          <!-- Card 6: Website Maintenance -->
+          <div class="service-card reveal reveal-up" style="transition-delay: 0.2s;">
+            <div class="service-icon">
+              <!-- Tool/Gear SVG -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.3C.5 6.7.9 9.8 2.9 11.8c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.6z"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Website Maintenance</h3>
+            <p class="service-desc">Continuous checks, security patches, asset compression, content updates, and backups to guarantee 100% uptime.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. WHY CHOOSE US -->
+    <section id="why" class="section dark-layout" style="background-color: #0c1222; border-top: 1px solid #1e293b;">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-subtitle" style="color: var(--accent);">Why CodeCraft</span>
+          <h2 class="section-title">Built Different to Deliver Excellence</h2>
+        </div>
+
+        <div class="why-grid">
+          <!-- Fast Delivery -->
+          <div class="why-card reveal reveal-up">
+            <div class="why-icon">
+              <!-- Rocket SVG -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/>
+              </svg>
+            </div>
+            <h3 class="why-title">Fast Delivery</h3>
+            <p class="why-desc">We follow strict agile processes to ship projects efficiently without compromising on QA checks.</p>
+          </div>
+
+          <!-- Clean Code -->
+          <div class="why-card reveal reveal-up" style="transition-delay: 0.1s;">
+            <div class="why-icon">
+              <!-- Brackets SVG -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/>
+              </svg>
+            </div>
+            <h3 class="why-title">Clean Code</h3>
+            <p class="why-desc">Highly documented, formatted, search-engine-friendly, and modular standard codes ready for production developers.</p>
+          </div>
+
+          <!-- Responsive Design -->
+          <div class="why-card reveal reveal-up" style="transition-delay: 0.2s;">
+            <div class="why-icon">
+              <!-- Design Device SVG -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M21 2H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h7l-2 3v1h8v-1l-2-3h7c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H3V4h18v12z"/>
+              </svg>
+            </div>
+            <h3 class="why-title">Responsive Design</h3>
+            <p class="why-desc">Beautiful rendering on retina displays, small screens, and modern wide layout monitors alike.</p>
+          </div>
+
+          <!-- 24/7 Support -->
+          <div class="why-card reveal reveal-up" style="transition-delay: 0.3s;">
+            <div class="why-icon">
+              <!-- Headphones SVG -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2c-4.97 0-9 4.03-9 9v7c0 1.66 1.34 3 3 3h3v-8H5v-2c0-3.87 3.13-7 7-7s7 3.13 7 7v2h-4v8h3c1.66 0 3-1.34 3-3v-7c0-4.97-4.03-9-9-9z"/>
+              </svg>
+            </div>
+            <h3 class="why-title">24/7 Support</h3>
+            <p class="why-desc">A dedicated team ready to address system hiccups and deployment issues around the clock.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Wave divider reverse -->
+      <div class="wave-divider" style="bottom: auto; top: 0; transform: none;">
+        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 7. FEATURE SECTION -->
+    <section id="features" class="section">
+      <div class="container feature-grid">
+        <div class="feature-image reveal reveal-left">
+          <!-- Database Cloud Mockup SVG -->
+          <svg viewBox="0 0 500 450" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="cloud-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#3B82F6" />
+                <stop offset="100%" stop-color="#1E40AF" />
+              </linearGradient>
+            </defs>
+            <!-- Cloud representation -->
+            <path d="M 150 250 A 60 60 0 0 1 250 180 A 80 80 0 0 1 390 220 A 60 60 0 0 1 350 330 L 150 330 A 50 50 0 0 1 150 250 Z" fill="url(#cloud-grad)" stroke="#FFFFFF" stroke-width="4" filter="drop-shadow(0 15px 30px rgba(37,99,235,0.25))" />
+            
+            <!-- Connection lines & gears -->
+            <circle cx="280" cy="120" r="25" fill="#EF4444" opacity="0.15" />
+            <line x1="280" y1="145" x2="280" y2="180" stroke="#E2E8F0" stroke-width="3" stroke-dasharray="6" />
+            
+            <circle cx="100" cy="200" r="30" fill="#10B981" opacity="0.15" />
+            <line x1="130" y1="210" x2="180" y2="240" stroke="#E2E8F0" stroke-width="3" stroke-dasharray="6" />
+            
+            <!-- Shield lock element floating -->
+            <g transform="translate(260, 240)">
+              <rect width="60" height="60" rx="30" fill="#FFFFFF" filter="drop-shadow(0 8px 16px rgba(0,0,0,0.1))" />
+              <path d="M 30 18 L 18 23 L 18 35 C 18 43, 25 48, 30 50 C 35 48, 42 43, 42 35 L 42 23 Z" fill="#10B981" />
+              <path d="M 27 30 L 33 30" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+            </g>
+          </svg>
+        </div>
+
+        <div class="feature-content reveal reveal-right">
+          <span class="section-subtitle">Features</span>
+          <h2 class="section-title">Built with Next-Gen Engineering Protocols</h2>
+          <p class="about-desc">
+            We focus on core features that ensure your system scales without downtime. From fast database querying to clean SEO structures, we do it all.
+          </p>
+
+          <div class="feature-list">
+            <!-- Feature Item 1 -->
+            <div class="feature-item">
+              <div class="feature-check">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+              </div>
+              <div class="feature-item-text">
+                <strong>Modern UI</strong>
+                Interactive modules built utilizing HSL custom coordinates.
+              </div>
+            </div>
+
+            <!-- Feature Item 2 -->
+            <div class="feature-item">
+              <div class="feature-check">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+              </div>
+              <div class="feature-item-text">
+                <strong>Fast Performance</strong>
+                Optimized images and compressed stylesheets for sub-second page rendering.
+              </div>
+            </div>
+
+            <!-- Feature Item 3 -->
+            <div class="feature-item">
+              <div class="feature-check">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+              </div>
+              <div class="feature-item-text">
+                <strong>SEO Friendly</strong>
+                Search engine friendly layouts mapping metadata, robot rules, and tags.
+              </div>
+            </div>
+
+            <!-- Feature Item 4 -->
+            <div class="feature-item">
+              <div class="feature-check">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                </svg>
+              </div>
+              <div class="feature-item-text">
+                <strong>Mobile Responsive & Cross Browser</strong>
+                Pixel perfect representations across Chrome, Safari, Firefox, Edge, and iOS/Android.
+              </div>
+            </div>
+          </div>
+
+          <a href="#about" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. OUR PROCESS SECTION -->
+    <section id="process" class="section" style="background-color: #F1F5F9;">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-subtitle">Workflow</span>
+          <h2 class="section-title">Our Process to Build Masterpieces</h2>
+        </div>
+
+        <div class="process-timeline">
+          <!-- Timeline Progress Line -->
+          <div class="process-progress-bar"></div>
+
+          <!-- Step 1: Research -->
+          <div class="process-step reveal reveal-up">
+            <div class="process-node">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+              </svg>
+            </div>
+            <h3 class="process-title">1. Research</h3>
+            <p class="process-desc">Understanding client specifications and researching the target audience base.</p>
+          </div>
+
+          <!-- Step 2: Design -->
+          <div class="process-step reveal reveal-up" style="transition-delay: 0.1s;">
+            <div class="process-node">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/>
+              </svg>
+            </div>
+            <h3 class="process-title">2. Design</h3>
+            <p class="process-desc">Drafting high-end user interfaces, visual design schemes, and layouts.</p>
+          </div>
+
+          <!-- Step 3: Development -->
+          <div class="process-step reveal reveal-up" style="transition-delay: 0.2s;">
+            <div class="process-node">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/>
+              </svg>
+            </div>
+            <h3 class="process-title">3. Development</h3>
+            <p class="process-desc">Engineering clean backend systems and semantic frontend environments.</p>
+          </div>
+
+          <!-- Step 4: Launch -->
+          <div class="process-step reveal reveal-up" style="transition-delay: 0.3s;">
+            <div class="process-node">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 13h11.86l-5.43 5.43 1.42 1.42L21.14 12l-8.29-8.29-1.42 1.42L16.86 11H5v2z"/>
+              </svg>
+            </div>
+            <h3 class="process-title">4. Launch</h3>
+            <p class="process-desc">Publishing client systems live onto web hosts and testing cross-browser rendering.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. TESTIMONIALS SECTION -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-subtitle">Reviews</span>
+          <h2 class="section-title">What Our Clients Say About Us</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card reveal reveal-up">
+            <div class="stars">
+              <!-- Star 1-5 SVGs -->
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="testimonial-text">
+              "Working with CodeCraft has completely revolutionized our digital interface. We've seen a 40% uptick in customer conversions in our first 3 months alone!"
+            </p>
+            <div class="testimonial-user">
+              <!-- Avatar SVG representation -->
+              <svg class="testimonial-avatar" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="50" fill="#60A5FA" />
+                <path d="M 50 25 A 15 15 0 1 0 50 55 A 15 15 0 1 0 50 25 Z M 15 85 A 35 35 0 0 1 85 85" fill="#1E40AF" />
+              </svg>
+              <div class="testimonial-info">
+                <h4>Sarah Jenkins</h4>
+                <p>Founder, CloudScale</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card reveal reveal-up" style="transition-delay: 0.1s;">
+            <div class="stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="testimonial-text">
+              "The design is incredibly clean and functional. We receive constant praise from clients regarding how intuitive our checkout flow is. Highly recommended."
+            </p>
+            <div class="testimonial-user">
+              <svg class="testimonial-avatar" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="50" fill="#C084FC" />
+                <path d="M 50 25 A 15 15 0 1 0 50 55 A 15 15 0 1 0 50 25 Z M 15 85 A 35 35 0 0 1 85 85" fill="#8B5CF6" />
+              </svg>
+              <div class="testimonial-info">
+                <h4>David Miller</h4>
+                <p>CTO, FinVerge</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card reveal reveal-up" style="transition-delay: 0.2s;">
+            <div class="stars">
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </div>
+            <p class="testimonial-text">
+              "We needed a quick-turnaround landing page for our fundraising round. CodeCraft shipped it within 5 days. We raised our Seed round of $2M successfully."
+            </p>
+            <div class="testimonial-user">
+              <svg class="testimonial-avatar" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="50" fill="#34D399" />
+                <path d="M 50 25 A 15 15 0 1 0 50 55 A 15 15 0 1 0 50 25 Z M 15 85 A 35 35 0 0 1 85 85" fill="#10B981" />
+              </svg>
+              <div class="testimonial-info">
+                <h4>Elena Rostova</h4>
+                <p>Co-Founder, PeakDev</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. CALL TO ACTION -->
+    <section class="section" style="padding-top: 50px;">
+      <div class="container">
+        <div class="cta-banner reveal reveal-fade">
+          <h2>Ready to Build Your Dream Website?</h2>
+          <p>Let's collaborate to structure, code, and deploy an amazing online representation of your business brand.</p>
+          <a href="#contact" class="btn btn-white">Start Your Project</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-info reveal reveal-left">
+          <div class="contact-info-text">
+            <span class="section-subtitle">Get in touch</span>
+            <h3>Let's Craft Something Beautiful</h3>
+            <p>Fill out the form or reach out via email/phone. We will respond within 12 business hours.</p>
+          </div>
+
+          <div class="contact-details">
+            <!-- Email -->
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                </svg>
+              </div>
+              <div class="contact-detail-content">
+                <h4>Email Us</h4>
+                <p>hello@codecraft.com</p>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                </svg>
+              </div>
+              <div class="contact-detail-content">
+                <h4>Call Us</h4>
+                <p>+1 (555) 019-2834</p>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                </svg>
+              </div>
+              <div class="contact-detail-content">
+                <h4>Find Us</h4>
+                <p>Silicon Valley, California, USA</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social links -->
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m13 2h-2.5A3.5 3.5 0 0 0 12 8.5V11h-2v3h2v7h3v-7h3v-3h-3V9a1 1 0 0 1 1-1h2V5z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Twitter">
+              <svg viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m13 6.5c-.5.2-1 .3-1.6.4.6-.3 1-.9 1.2-1.5-.5.3-1.1.5-1.7.6a2.8 2.8 0 0 0-4.8 2.5A8 8 0 0 1 5.3 6.7a2.8 2.8 0 0 0 .9 3.7c-.4 0-.8-.1-1.2-.3v.1a2.8 2.8 0 0 0 2.2 2.7c-.4.1-.8.1-1.2.1a2.8 2.8 0 0 0 2.6 1.9A5.6 5.6 0 0 1 3 16.4a8 8 0 0 0 4.3 1.3c5.2 0 8-4.3 8-8v-.4c.5-.4 1-.8 1.4-1.3z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="GitHub">
+              <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-card reveal reveal-right">
+          <form id="contactForm" novalidate>
+            <!-- Name -->
+            <div class="form-group">
+              <input type="text" id="formName" class="form-input" placeholder=" " required>
+              <label for="formName" class="form-label">Full Name</label>
+            </div>
+            
+            <!-- Email -->
+            <div class="form-group">
+              <input type="email" id="formEmail" class="form-input" placeholder=" " required>
+              <label for="formEmail" class="form-label">Email Address</label>
+            </div>
+
+            <!-- Message -->
+            <div class="form-group">
+              <textarea id="formMessage" class="form-input" placeholder=" " required></textarea>
+              <label for="formMessage" class="form-label">Message</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: 10px;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <!-- Footer Info -->
+        <div class="footer-info">
+          <a href="#home" class="logo" style="color: white; margin-bottom: 20px;">
+            <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 2L2 9l14 7 14-7-14-7z" fill="var(--accent)"/>
+              <path d="M2 17l14 7 14-7" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M2 23l14 7 14-7" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Code<span>Craft</span>
+          </a>
+          <p>
+            Building premium next-generation websites that represent startups and businesses cleanly and dynamically.
+          </p>
+        </div>
+
+        <!-- Footer Links Quick Links -->
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Links Services -->
+        <div>
+          <h3 class="footer-heading">Services</h3>
+          <ul class="footer-links">
+            <li><a href="#services">Web Design</a></li>
+            <li><a href="#services">Frontend Dev</a></li>
+            <li><a href="#services">Responsive Design</a></li>
+            <li><a href="#services">UI/UX Design</a></li>
+            <li><a href="#services">SEO setup</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Newsletter -->
+        <div class="footer-newsletter">
+          <h3 class="footer-heading">Newsletter</h3>
+          <p>Subscribe to receive tech insight bulletins monthly.</p>
+          <form class="newsletter-form">
+            <input type="email" class="form-input" placeholder="Your email address" required aria-label="Email Address">
+            <button type="submit" aria-label="Subscribe">
+              <!-- Send Arrow Icon -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CodeCraft. All Rights Reserved.</p>
+        <!-- Footer Social links -->
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m13 2h-2.5A3.5 3.5 0 0 0 12 8.5V11h-2v3h2v7h3v-7h3v-3h-3V9a1 1 0 0 1 1-1h2V5z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Twitter">
+            <svg viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m13 6.5c-.5.2-1 .3-1.6.4.6-.3 1-.9 1.2-1.5-.5.3-1.1.5-1.7.6a2.8 2.8 0 0 0-4.8 2.5A8 8 0 0 1 5.3 6.7a2.8 2.8 0 0 0 .9 3.7c-.4 0-.8-.1-1.2-.3v.1a2.8 2.8 0 0 0 2.2 2.7c-.4.1-.8.1-1.2.1a2.8 2.8 0 0 0 2.6 1.9A5.6 5.6 0 0 1 3 16.4a8 8 0 0 0 4.3 1.3c5.2 0 8-4.3 8-8v-.4c.5-.4 1-.8 1.4-1.3z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Vanilla JS Link -->
+  <script src="script.js"></script>
+</body>
+</html>
